@@ -45,8 +45,8 @@
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=miraziz-Developer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miraziz-Developer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=miraziz-Developer&theme=tokyonight" alt="stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=miraziz-Developer&theme=tokyonight" alt="top languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=miraziz-Developer&theme=tokyonight&hide_border=true" alt="streak" />
 </div>
